@@ -1,0 +1,6 @@
+{
+  "name": "AI Life Planner",
+  "description": "A modern, intelligent life planner to organize goals, routines, habits, and personal growth with custom AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
